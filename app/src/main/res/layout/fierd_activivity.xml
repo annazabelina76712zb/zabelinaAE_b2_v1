@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".FierdActivivity"
+    android:orientation="vertical"
+    android:background="@color/back">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+        android:text="Геометрический калькулятор"
+        android:layout_gravity="center"
+        android:textStyle="bold"
+        android:textSize="28dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginLeft="10dp">
+
+    </TextView>
+
+    <ImageView
+        android:layout_width="150dp"
+        android:layout_height="133dp"
+        android:background="@drawable/image1"
+        android:layout_gravity="center"
+        android:layout_marginTop="70px"
+        android:layout_marginBottom="120dp"
+        >
+    </ImageView>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Результат вычислений"
+        android:textColor="@color/white"
+        android:layout_marginLeft="30dp"
+        android:layout_marginBottom="30dp"
+        android:textSize="18dp"
+        android:textStyle="bold"
+        >
+
+    </TextView>
+
+    <EditText
+
+        android:layout_width="350dp"
+        android:layout_height="50dp"
+        android:padding="10dp"
+        android:textColorHint="#979797"
+        android:hint="Название выбранной фигуры"
+        android:layout_marginBottom="27dp"
+        android:background="@drawable/textstyle"
+        android:layout_gravity="center">
+
+    </EditText>
+
+    <EditText
+        android:id="@+id/etPass"
+        android:layout_width="350dp"
+        android:layout_height="50dp"
+        android:padding="10dp"
+        android:textColorHint="#979797"
+        android:hint="РЕЗУЛЬТАТ"
+        android:textAlignment="center"
+        android:background="@drawable/textstyle"
+        android:layout_gravity="center">
+
+    </EditText>
+
+    <Button
+        android:id="@+id/btnReg2"
+        android:layout_width="370dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="200px"
+        android:layout_gravity="center"
+        android:text="Регистрация"
+        android:background="@drawable/btnstyle"
+        android:textStyle="bold"
+        android:textSize="20dp"
+        android:textColor="@color/white">
+
+    </Button>
+
+
+</LinearLayout>

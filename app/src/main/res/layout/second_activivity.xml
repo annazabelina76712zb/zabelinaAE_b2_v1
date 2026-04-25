@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".SecondActivivity"
+    android:background="@color/back">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+        android:text="Выбор фигур"
+        android:layout_gravity="center"
+        android:textStyle="bold"
+        android:textSize="30dp"
+        android:layout_marginTop="70dp"
+        android:layout_marginLeft="10dp">
+
+    </TextView>
+
+    <ImageView
+        android:layout_width="350dp"
+        android:layout_height="253dp"
+        android:background="@drawable/fig1"
+        android:layout_gravity="center"
+        android:layout_marginTop="140px"
+        android:layout_marginBottom="10dp"
+        >
+    </ImageView>
+
+<Spinner
+    android:layout_width="350dp"
+    android:layout_height="50dp"
+    android:background="@drawable/textstyle"
+    android:layout_gravity="center"
+    android:layout_marginBottom="30dp">
+
+</Spinner>
+    <EditText
+        android:id="@+id/etPass"
+        android:layout_width="350dp"
+        android:layout_height="50dp"
+        android:padding="10dp"
+        android:textColorHint="#979797"
+        android:hint="Введите данные для расчета"
+        android:background="@drawable/textstyle"
+
+        android:layout_gravity="center">
+
+    </EditText>
+
+    <Button
+        android:id="@+id/btnRas"
+        android:layout_width="370dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="200px"
+        android:layout_gravity="center"
+        android:text="Выполнить расчет"
+        android:background="@drawable/btnstyle"
+        android:textStyle="bold"
+        android:textSize="20dp"
+        android:textColor="@color/white">
+
+    </Button>
+
+
+</LinearLayout>
